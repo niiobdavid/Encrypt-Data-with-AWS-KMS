@@ -6,6 +6,10 @@
 
 **Author:** Nii OB
 
+## Video Demonstration
+
+- ### [YouTube: Encrypt Data with AWS KMS | DynamoDB Encryption, IAM & Key Management](https://youtu.be/nLkFO3WU3mg)
+
 ---
 
 ## Introducing Today's Project!
